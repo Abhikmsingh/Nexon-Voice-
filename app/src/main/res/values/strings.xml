@@ -1,0 +1,108 @@
+<resources>
+    <string name="app_name">Nexon</string>
+    <string name="nexon_tagline">Live Internet AI Voice Assistant</string>
+
+    <!-- Live Status Pills -->
+    <string name="status_ready">LIVE WEB · READY</string>
+    <string name="status_direct_ready">DIRECT AI · READY</string>
+    <string name="status_listening">LISTENING</string>
+    <string name="status_recording_voice">RECORDING VOICE</string>
+    <string name="status_searching">SEARCHING LIVE WEB</string>
+    <string name="status_thinking">SYNTHESIZING</string>
+    <string name="status_speaking">SPEAKING</string>
+    <string name="status_error">ATTENTION NEEDED</string>
+
+    <!-- Hero & Voice Stage -->
+    <string name="hero_greeting">How can I help you?</string>
+    <string name="hero_subtitle">Speak in English, Hindi, or Hinglish—connected to live search and Gemini AI.</string>
+    <string name="mic_tap_to_speak">Tap orb to speak</string>
+    <string name="mic_listening_hint">Listening… tap orb to finish</string>
+    <string name="mic_recording_hint">Recording voice… tap orb to send</string>
+    <string name="mic_stop_speaking">Tap orb to interrupt</string>
+    <string name="mic_processing_hint">Pulling real-time information…</string>
+    <string name="input_placeholder">Ask Nexon by voice or text…</string>
+
+    <!-- Quick Voice Controls -->
+    <string name="voice_hands_free_pill">Hands-Free</string>
+    <string name="voice_mode_live">Live Mic</string>
+    <string name="voice_mode_ai_audio">AI Audio</string>
+    <string name="voice_lang_auto">Auto</string>
+    <string name="voice_lang_en_us">English</string>
+    <string name="voice_lang_en_in">Eng (IN)</string>
+    <string name="voice_lang_hi">हिन्दी</string>
+    <string name="voice_message_label">Voice message</string>
+    <string name="voice_cancel_recording">Cancel</string>
+    <string name="voice_send_recording">Send Voice</string>
+    <string name="voice_test_sample_en">Hi, I am Nexon, your AI voice assistant. Ready whenever you are.</string>
+    <string name="voice_test_sample_hi">नमस्ते, मैं नेक्सन हूँ, आपका एआई वॉइस असिस्टेंट। बताइए मैं आपकी क्या मदद करूँ?</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_voice_orb">Nexon voice assistant orb</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_settings">Open Nexon settings</string>
+    <string name="cd_new_chat">Start new conversation</string>
+    <string name="cd_speak_reply">Read reply aloud</string>
+    <string name="cd_stop_speech">Stop speaking</string>
+    <string name="cd_copy_reply">Copy reply</string>
+    <string name="cd_open_source">Open web source</string>
+    <string name="cd_mic_button">Speak to Nexon</string>
+    <string name="cd_stop_listening">Stop listening</string>
+    <string name="cd_nexon_backdrop">Nexon acoustic atmospheric backdrop</string>
+    <string name="cd_web_status">Live web connection indicator</string>
+    <string name="cd_toggle_voice_output">Toggle Nexon voice output</string>
+    <string name="cd_cancel_recording">Cancel voice recording</string>
+    <string name="cd_send_voice_recording">Send voice recording to Nexon</string>
+
+    <!-- Message & Grounding Labels -->
+    <string name="badge_live_web">LIVE WEB</string>
+    <string name="badge_sources">Verified Sources</string>
+    <string name="label_searched_for">Searched:</string>
+    <string name="label_you">YOU</string>
+    <string name="label_nexon">NEXON</string>
+    <string name="copied_feedback">Copied to clipboard</string>
+
+    <!-- Settings Bottom Sheet -->
+    <string name="settings_title">Voice &amp; Live Web</string>
+    <string name="settings_auto_speak">Auto-Speak Replies</string>
+    <string name="settings_auto_speak_desc">Read Nexon answers aloud automatically</string>
+    <string name="settings_hands_free">Hands-Free Follow-Up</string>
+    <string name="settings_hands_free_desc">Listen again after Nexon finishes speaking</string>
+    <string name="settings_web_grounding">Live Internet Search</string>
+    <string name="settings_web_grounding_desc">Use real-time web grounding with citations</string>
+    <string name="settings_voice_language">Voice Language</string>
+    <string name="settings_voice_input_mode">Voice Input Engine</string>
+    <string name="settings_voice_input_mode_desc">Direct AI Audio sends voice straight to Gemini for Hindi, Hinglish &amp; multilingual accuracy</string>
+    <string name="settings_voice_persona">Assistant Voice</string>
+    <string name="settings_voice_default">System Default</string>
+    <string name="settings_test_voice">Test Voice</string>
+    <string name="settings_speech_rate">Voice Speed</string>
+    <string name="settings_speech_pitch">Voice Pitch</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_dark">Obsidian</string>
+    <string name="settings_theme_light">Nordic</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_clear_chat">Clear Conversation</string>
+
+    <!-- Permissions & Errors -->
+    <string name="permission_mic_denied">Microphone permission is required for voice input. You can still type below.</string>
+    <string name="speech_unavailable">Live speech service unavailable — switched to Gemini AI Audio recording.</string>
+    <string name="speech_no_match">Didn\'t catch that. Tap the orb to try speaking again.</string>
+    <string name="voice_recording_too_short">Voice clip was too short. Hold or speak a little longer.</string>
+    <string name="voice_recording_failed">Unable to record microphone audio on this device.</string>
+    <string name="error_empty_response">Nexon received an empty response. Please try asking again.</string>
+    <string name="error_timeout">The live request timed out. Please try again.</string>
+    <string name="retry_action">Retry</string>
+    <string name="dismiss_action">Dismiss</string>
+
+    <!-- Quick Real-Time Starter Prompts -->
+    <string name="prompt_news_label">Breaking News</string>
+    <string name="prompt_news_query">What are the top breaking world news stories right now?</string>
+    <string name="prompt_tech_label">Tech &amp; AI</string>
+    <string name="prompt_tech_query">What are the latest major technology and AI headlines today?</string>
+    <string name="prompt_markets_label">Market Pulse</string>
+    <string name="prompt_markets_query">Give me a concise live update on major stock markets and crypto today.</string>
+    <string name="prompt_science_label">Space &amp; Science</string>
+    <string name="prompt_science_query">What are the latest space exploration and science updates this week?</string>
+    <string name="prompt_sports_label">Sports Today</string>
+    <string name="prompt_sports_query">What are today\'s top sports scores and headlines?</string>
+</resources>

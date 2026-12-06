@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Nexon",
+  "description": "AI voice assistant connected to the live internet for accurate, real-time answers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
